@@ -1,0 +1,10 @@
+{
+  "name": "pi-shopify-theme",
+  "version": "1.0.0",
+  "description": "A Shopify-branded dark theme for pi.",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "pi": {
+    "themes": ["./themes"]
+  }
+}
